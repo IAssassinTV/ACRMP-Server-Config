@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <root>
     <Warehouse memberName="Warehouse">
-        <m_UnlockableReferenceList Array_Size="1306">
+        <m_UnlockableReferenceList Array_Size="1311">
             <Reference propertyName="UnlockableReferenceList" classID="614032972" objID="395991211">
                 <UnlockableMap memberName="UnlockableReferenceList">
                     <Icon value="386389562" />
@@ -40055,6 +40055,151 @@
                         </MpWorld>
                     </Reference>
                 </UnlockableMap>
+            </Reference>
+            <Reference propertyName="UnlockableReferenceList" classID="1002420068" objID="2813329410">
+                <ProfileSet memberName="UnlockableReferenceList">
+                    <Icon value="386389542" />
+                    <Index value="1306" />
+                    <UIString memberName="NameString">
+                        <OasisLineID value="1080343194" />
+                    </UIString>
+                    <UIString memberName="DescriptionString">
+                        <OasisLineID value="338610" />
+                    </UIString>
+                    <UIString memberName="EvolutionInfoString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <UIString memberName="ControlDescString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <UIString memberName="ParamDescString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <Price value="80" />
+                    <IsVisibleInBeta value="false" />
+                    <IsInitiallyHidden value="false" />
+                    <m_ActiveAbilities Array_Size="0" />
+                    <m_PassiveAbilities Array_Size="0" />
+                    <m_WinBonusAbilities Array_Size="0" />
+                    <m_LoseBonusAbilities Array_Size="0" />
+                    <IsEditable value="true" />
+                </ProfileSet>
+            </Reference>
+            <Reference propertyName="UnlockableReferenceList" classID="1002420068" objID="2813329411">
+                <ProfileSet memberName="UnlockableReferenceList">
+                    <Icon value="386389542" />
+                    <Index value="1307" />
+                    <UIString memberName="NameString">
+                        <OasisLineID value="1081391770" />
+                    </UIString>
+                    <UIString memberName="DescriptionString">
+                        <OasisLineID value="338610" />
+                    </UIString>
+                    <UIString memberName="EvolutionInfoString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <UIString memberName="ControlDescString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <UIString memberName="ParamDescString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <Price value="80" />
+                    <IsVisibleInBeta value="false" />
+                    <IsInitiallyHidden value="false" />
+                    <m_ActiveAbilities Array_Size="0" />
+                    <m_PassiveAbilities Array_Size="0" />
+                    <m_WinBonusAbilities Array_Size="0" />
+                    <m_LoseBonusAbilities Array_Size="0" />
+                    <IsEditable value="true" />
+                </ProfileSet>
+            </Reference>
+            <Reference propertyName="UnlockableReferenceList" classID="1002420068" objID="2813329412">
+                <ProfileSet memberName="UnlockableReferenceList">
+                    <Icon value="386389542" />
+                    <Index value="1308" />
+                    <UIString memberName="NameString">
+                        <OasisLineID value="1082440346" />
+                    </UIString>
+                    <UIString memberName="DescriptionString">
+                        <OasisLineID value="338610" />
+                    </UIString>
+                    <UIString memberName="EvolutionInfoString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <UIString memberName="ControlDescString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <UIString memberName="ParamDescString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <Price value="80" />
+                    <IsVisibleInBeta value="false" />
+                    <IsInitiallyHidden value="false" />
+                    <m_ActiveAbilities Array_Size="0" />
+                    <m_PassiveAbilities Array_Size="0" />
+                    <m_WinBonusAbilities Array_Size="0" />
+                    <m_LoseBonusAbilities Array_Size="0" />
+                    <IsEditable value="true" />
+                </ProfileSet>
+            </Reference>
+            <Reference propertyName="UnlockableReferenceList" classID="1002420068" objID="2813329413">
+                <ProfileSet memberName="UnlockableReferenceList">
+                    <Icon value="386389542" />
+                    <Index value="1309" />
+                    <UIString memberName="NameString">
+                        <OasisLineID value="1083488922" />
+                    </UIString>
+                    <UIString memberName="DescriptionString">
+                        <OasisLineID value="338610" />
+                    </UIString>
+                    <UIString memberName="EvolutionInfoString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <UIString memberName="ControlDescString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <UIString memberName="ParamDescString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <Price value="80" />
+                    <IsVisibleInBeta value="false" />
+                    <IsInitiallyHidden value="false" />
+                    <m_ActiveAbilities Array_Size="0" />
+                    <m_PassiveAbilities Array_Size="0" />
+                    <m_WinBonusAbilities Array_Size="0" />
+                    <m_LoseBonusAbilities Array_Size="0" />
+                    <IsEditable value="true" />
+                </ProfileSet>
+            </Reference>
+            <Reference propertyName="UnlockableReferenceList" classID="1002420068" objID="2813329414">
+                <ProfileSet memberName="UnlockableReferenceList">
+                    <Icon value="386389542" />
+                    <Index value="1310" />
+                    <UIString memberName="NameString">
+                        <OasisLineID value="1084537498" />
+                    </UIString>
+                    <UIString memberName="DescriptionString">
+                        <OasisLineID value="338610" />
+                    </UIString>
+                    <UIString memberName="EvolutionInfoString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <UIString memberName="ControlDescString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <UIString memberName="ParamDescString">
+                        <OasisLineID value="-1" />
+                    </UIString>
+                    <Price value="80" />
+                    <IsVisibleInBeta value="false" />
+                    <IsInitiallyHidden value="false" />
+                    <m_ActiveAbilities Array_Size="0" />
+                    <m_PassiveAbilities Array_Size="0" />
+                    <m_WinBonusAbilities Array_Size="0" />
+                    <m_LoseBonusAbilities Array_Size="0" />
+                    <IsEditable value="true" />
+                </ProfileSet>
             </Reference>
         </m_UnlockableReferenceList>
     </Warehouse>

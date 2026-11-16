@@ -639,7 +639,7 @@
                             <Level value="30" />
                         </UnlockConditionLevel>
                     </Pointer>
-                    <m_UnlockableList Array_Size="17">
+                    <m_UnlockableList Array_Size="18">
                         <Handle propertyName="UnlockableList" objID="542520161" />
                         <Handle propertyName="UnlockableList" objID="694054963" />
                         <Handle propertyName="UnlockableList" objID="694056585" />
@@ -657,6 +657,7 @@
                         <Handle propertyName="UnlockableList" objID="495641878" />
                         <Handle propertyName="UnlockableList" objID="495641616" />
                         <Handle propertyName="UnlockableList" objID="1081057298" />
+                        <Handle propertyName="UnlockableList" objID="2813329410" />
                     </m_UnlockableList>
                 </UnlockRule>
             </Reference>
@@ -758,7 +759,7 @@
                             <Level value="35" />
                         </UnlockConditionLevel>
                     </Pointer>
-                    <m_UnlockableList Array_Size="15">
+                    <m_UnlockableList Array_Size="16">
                         <Handle propertyName="UnlockableList" objID="542520160" />
                         <Handle propertyName="UnlockableList" objID="694055019" />
                         <Handle propertyName="UnlockableList" objID="694056593" />
@@ -774,6 +775,7 @@
                         <Handle propertyName="UnlockableList" objID="499561160" />
                         <Handle propertyName="UnlockableList" objID="541706447" />
                         <Handle propertyName="UnlockableList" objID="541708187" />
+                        <Handle propertyName="UnlockableList" objID="2813329411" />
                     </m_UnlockableList>
                 </UnlockRule>
             </Reference>
@@ -875,7 +877,7 @@
                             <Level value="40" />
                         </UnlockConditionLevel>
                     </Pointer>
-                    <m_UnlockableList Array_Size="15">
+                    <m_UnlockableList Array_Size="16">
                         <Handle propertyName="UnlockableList" objID="542520159" />
                         <Handle propertyName="UnlockableList" objID="694055091" />
                         <Handle propertyName="UnlockableList" objID="694056601" />
@@ -891,6 +893,7 @@
                         <Handle propertyName="UnlockableList" objID="495641552" />
                         <Handle propertyName="UnlockableList" objID="495641632" />
                         <Handle propertyName="UnlockableList" objID="495641894" />
+                        <Handle propertyName="UnlockableList" objID="2813329412" />
                     </m_UnlockableList>
                 </UnlockRule>
             </Reference>
@@ -992,7 +995,7 @@
                             <Level value="45" />
                         </UnlockConditionLevel>
                     </Pointer>
-                    <m_UnlockableList Array_Size="11">
+                    <m_UnlockableList Array_Size="12">
                         <Handle propertyName="UnlockableList" objID="485125782" />
                         <Handle propertyName="UnlockableList" objID="3409204024" />
                         <Handle propertyName="UnlockableList" objID="3409204060" />
@@ -1004,6 +1007,7 @@
                         <Handle propertyName="UnlockableList" objID="499561158" />
                         <Handle propertyName="UnlockableList" objID="541706445" />
                         <Handle propertyName="UnlockableList" objID="541708185" />
+                        <Handle propertyName="UnlockableList" objID="2813329413" />
                     </m_UnlockableList>
                 </UnlockRule>
             </Reference>
@@ -1094,7 +1098,7 @@
                             <Level value="50" />
                         </UnlockConditionLevel>
                     </Pointer>
-                    <m_UnlockableList Array_Size="15">
+                    <m_UnlockableList Array_Size="16">
                         <Handle propertyName="UnlockableList" objID="542520158" />
                         <Handle propertyName="UnlockableList" objID="536928195" />
                         <Handle propertyName="UnlockableList" objID="694057153" />
@@ -1110,6 +1114,7 @@
                         <Handle propertyName="UnlockableList" objID="495641584" />
                         <Handle propertyName="UnlockableList" objID="495641664" />
                         <Handle propertyName="UnlockableList" objID="495641926" />
+                        <Handle propertyName="UnlockableList" objID="2813329414" />
                     </m_UnlockableList>
                 </UnlockRule>
             </Reference>
