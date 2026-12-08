@@ -62,7 +62,7 @@
     <GBrick_TargetInfo Start="XML_InGame" Stop="XML_EndGame" />
     <GBrick_TeammateAssassinFeedback Start="XML_InGame" Stop="XML_EndGame" ShowArrow="true" ShowArrowOffscreen="false" DisplayDebug="false" />
     <GBrick_TeammateFeedback Start="XML_InGameFadeDone" Stop="XML_EndGame,XML_StartInterround" DisplayDebug="false" />
-    <GBrick_TeamSelection Start="ENGINE_GameModeInitialized" OnStarted="XML_TeamSelectionStarted" OnFinished="XML_SpawnInWhiteRoom" AllowedWhenEnded="true" TimeOut="1" EnabledInPrivate="true" EnabledInPublic="false" PrivateTimeOut="15" PublicTimeOut="0" />
+    <GBrick_TeamSelection Start="ENGINE_GameModeInitialized" OnStarted="XML_TeamSelectionStarted" OnFinished="XML_SpawnInWhiteRoom" AllowedWhenEnded="true" TimeOut="1" EnabledInPrivate="true" EnabledInPublic="false" PrivateTimeOut="30" PublicTimeOut="0" />
     <GBrick_Timer Start="XML_StartRound" Cancel="XML_NoMoreEnoughPlayers" Show="XML_InGame,XML_StartRound" Hide="XML_EndGame,XML_StartInterround" OnFinished="XML_TimerEnded" DurationFromNbTeams="true" GameDuration="300" Duration3Teams="240" Duration4Teams="180" Play1mnVoice="false" Play30sVoice="true" />
     <GBrick_VoiceChatRules FullVoiceChat="ENGINE_GameModeInitialized,XML_GameStateEnded" TeamVoiceChat="XML_SkinSelectionStarted,XML_GameStateStarted,XML_SelectTeamsFinished" />
 </GameMode>
